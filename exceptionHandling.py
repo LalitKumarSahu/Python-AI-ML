@@ -20,4 +20,6 @@ except ValueError:
      print(f"Invalid intput")     
 else:     
     print(f"ans = {ans}")
+finally:
+     print("End of program")    
 
