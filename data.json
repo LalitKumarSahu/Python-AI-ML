@@ -1,0 +1,9 @@
+{
+  "name":"Lalit",
+  "isTeacher":true,
+  "address":{
+    "city":"Lucknow",
+    "country":"India"
+  },
+  "subjects":["Python", "AI/ML"]
+}
