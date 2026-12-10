@@ -43,3 +43,16 @@ import os
 
 os.remove("sample2.txt")
 
+# practice WORD Search
+data = True
+line = 1
+with open("sample.txt", "r") as f:
+  while data:
+    data = f.readline()
+    if("pyhton" in data):
+      print(f"word found at line {line}")
+      break
+
+    print(data)
+    line += 1
+
