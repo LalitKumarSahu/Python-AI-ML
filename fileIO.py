@@ -34,8 +34,12 @@ f.close()
 
 # With keyword - dont need to close file explicity
 
-with open("sample.txt", "r") as f:
+with open("sample.txt", "r") as f: # f is a file object
   print(f.read())
 
 # Delete files 
+
+import os
+
+os.remove("sample2.txt")
 
