@@ -10,7 +10,7 @@ print(s)
 # empty set
 
 empty_set = set()
-print(type(empty_set()))
+print(type(empty_set))
 
 s.remove(5)
 s.clear()
